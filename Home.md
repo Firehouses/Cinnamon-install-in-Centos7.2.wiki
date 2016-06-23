@@ -1,4 +1,5 @@
-Welcome to the Cinnamon-install-in-Centos7.2 wiki!
+How to Add Cinnamon 2 Desktop to CentOS 7 Minimal Install?
+
 1 Installing EPEL and the X window system
 yum -y install epel-release
 yum -y groupinstall "X Window system"
